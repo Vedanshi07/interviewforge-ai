@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Agent Interview Simulator",
+  "description": "Interactive AI-powered interview simulator with multiple specialized agents (Technical, HR, Behavioral, and Feedback) featuring speech-to-text, resume parsing, real-time evaluation, and downloadable feedback reports.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
